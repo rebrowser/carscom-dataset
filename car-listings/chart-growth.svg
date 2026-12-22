@@ -65,10 +65,10 @@
           rx="1" fill="#22c55eb3" />
   <rect x="779" y="112" width="28" height="128"
           rx="1" fill="#22c55eb3" />
-  <rect x="809" y="238" width="28" height="2"
+  <rect x="809" y="214" width="28" height="26"
           rx="1" fill="#22c55eb3" />
   <!-- line (Total, left axis) -->
-  <polyline points="73,240 103,231 133,225 163,213 193,211 223,211 253,211 283,199 313,188 343,184 373,175 403,174 433,166 463,160 493,148 523,139 553,128 583,118 613,108 643,98 673,88 703,80 733,69 763,60 793,50 823,50" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="73,240 103,231 133,225 163,213 193,211 223,211 253,211 283,199 313,189 343,184 373,176 403,175 433,167 463,161 493,149 523,140 553,129 583,119 613,109 643,99 673,90 703,81 733,71 763,61 793,52 823,50" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
   <!-- left y-axis labels (Total) -->
   <text x="52" y="56" text-anchor="end"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#586069"
