@@ -1,6 +1,6 @@
 # Cars.com Vehicle Listings Dataset
 
-![Updated](https://img.shields.io/badge/updated-2026--12--31-brightgreen?style=flat-square)&nbsp;![Records](https://img.shields.io/badge/records-11.9M-blue?style=flat-square)&nbsp;[![Rebrowser](https://img.shields.io/badge/full%20dataset-rebrowser.net-orange?style=flat-square)](https://rebrowser.net/products/datasets/carscom)
+![Updated](https://img.shields.io/badge/updated-2027--01--01-brightgreen?style=flat-square)&nbsp;![Records](https://img.shields.io/badge/records-12.0M-blue?style=flat-square)&nbsp;[![Rebrowser](https://img.shields.io/badge/full%20dataset-rebrowser.net-orange?style=flat-square)](https://rebrowser.net/products/datasets/carscom)
 
 Daily sample of Cars.com vehicle listings with make, model, trim, mileage, body style, drivetrain, and dealer location across new and used inventory.
 
@@ -21,7 +21,7 @@ Sample of Cars.com vehicle listings with year, make, model, trim, mileage, body 
 
 
 
-> **11,930,120** total records from 2025-11-16 to 2026-12-27, **up to 30,000** rows in this sample (0.25% of full dataset).
+> **12,010,466** total records from 2025-11-16 to 2026-12-27, **up to 30,000** rows in this sample (0.25% of full dataset).
 > Exported as one file per day, up to 1,000 rows each, last 30 days retained.
 
 ![Data Growth](car-listings/chart-growth.svg)
@@ -54,8 +54,8 @@ Sample of Cars.com vehicle listings with year, make, model, trim, mileage, body 
 | `sellerName` 🔒 | `string` | 99% | Seller/dealer name (e.g., Liberty Mazda, Audi Richmond) |
 | `sellerCity` | `string` | 99% | Seller city location |
 | `sellerState` | `string` | 99% | Seller state abbreviation (e.g., CT, VA) |
-| `images` 🔒 | `array` | 50% | Array of all listing photo URLs |
-| `imagesCount` | `float` | 50% | Number of listing images |
+| `images` 🔒 | `array` | 51% | Array of all listing photo URLs |
+| `imagesCount` | `float` | 51% | Number of listing images |
 | `options` | `array` | 1% | Array of vehicle options (e.g., Adaptive Cruise Control, Heated Seats, Bluetooth) |
 | `optionsCount` | `float` | 1% | Number of vehicle options |
 | `description` | `string` | 1% | Seller description/notes about the vehicle |
@@ -76,8 +76,8 @@ Sample of Cars.com vehicle listings with year, make, model, trim, mileage, body 
 
 | Value | Count | Share |
 | --- | --- | --- |
-| Used | 7,403,349 | `████████████░░░░░░░░` 62.1% |
-| New | 4,526,771 | `████████░░░░░░░░░░░░` 37.9% |
+| Used | 7,456,650 | `████████████░░░░░░░░` 62.1% |
+| New | 4,553,816 | `████████░░░░░░░░░░░░` 37.9% |
 
 </details>
 
@@ -88,16 +88,16 @@ Sample of Cars.com vehicle listings with year, make, model, trim, mileage, body 
 
 | Value | Count | Share |
 | --- | --- | --- |
-| SUV | 6,555,474 | `███████████░░░░░░░░░` 55.1% |
-| Truck | 2,275,764 | `████░░░░░░░░░░░░░░░░` 19.1% |
-| Sedan | 1,912,891 | `███░░░░░░░░░░░░░░░░░` 16.1% |
-| Hatchback | 329,269 | `█░░░░░░░░░░░░░░░░░░░` 2.8% |
-| Coupe | 281,588 | `░░░░░░░░░░░░░░░░░░░░` 2.4% |
-| Passenger Van | 189,326 | `░░░░░░░░░░░░░░░░░░░░` 1.6% |
-| Convertible | 146,181 | `░░░░░░░░░░░░░░░░░░░░` 1.2% |
-| Cargo Van | 117,141 | `░░░░░░░░░░░░░░░░░░░░` 1.0% |
-| Wagon | 47,499 | `░░░░░░░░░░░░░░░░░░░░` 0.4% |
-| Minivan | 47,013 | `░░░░░░░░░░░░░░░░░░░░` 0.4% |
+| SUV | 6,600,182 | `███████████░░░░░░░░░` 55.1% |
+| Truck | 2,291,735 | `████░░░░░░░░░░░░░░░░` 19.1% |
+| Sedan | 1,925,149 | `███░░░░░░░░░░░░░░░░░` 16.1% |
+| Hatchback | 331,411 | `█░░░░░░░░░░░░░░░░░░░` 2.8% |
+| Coupe | 283,270 | `░░░░░░░░░░░░░░░░░░░░` 2.4% |
+| Passenger Van | 190,399 | `░░░░░░░░░░░░░░░░░░░░` 1.6% |
+| Convertible | 147,024 | `░░░░░░░░░░░░░░░░░░░░` 1.2% |
+| Cargo Van | 117,775 | `░░░░░░░░░░░░░░░░░░░░` 1.0% |
+| Wagon | 47,873 | `░░░░░░░░░░░░░░░░░░░░` 0.4% |
+| Minivan | 47,495 | `░░░░░░░░░░░░░░░░░░░░` 0.4% |
 
 </details>
 
@@ -108,16 +108,16 @@ Sample of Cars.com vehicle listings with year, make, model, trim, mileage, body 
 
 | Value | Count | Share |
 | --- | --- | --- |
-| Ford | 1,487,368 | `████░░░░░░░░░░░░░░░░` 18.1% |
-| Chevrolet | 1,264,438 | `███░░░░░░░░░░░░░░░░░` 15.4% |
-| Toyota | 1,208,793 | `███░░░░░░░░░░░░░░░░░` 14.7% |
-| Honda | 827,758 | `██░░░░░░░░░░░░░░░░░░` 10.1% |
-| Nissan | 677,960 | `██░░░░░░░░░░░░░░░░░░` 8.2% |
-| Hyundai | 602,661 | `█░░░░░░░░░░░░░░░░░░░` 7.3% |
-| Jeep | 599,943 | `█░░░░░░░░░░░░░░░░░░░` 7.3% |
-| Kia | 597,908 | `█░░░░░░░░░░░░░░░░░░░` 7.3% |
-| GMC | 517,903 | `█░░░░░░░░░░░░░░░░░░░` 6.3% |
-| BMW | 438,050 | `█░░░░░░░░░░░░░░░░░░░` 5.3% |
+| Ford | 1,497,509 | `████░░░░░░░░░░░░░░░░` 18.1% |
+| Chevrolet | 1,273,991 | `███░░░░░░░░░░░░░░░░░` 15.4% |
+| Toyota | 1,216,797 | `███░░░░░░░░░░░░░░░░░` 14.7% |
+| Honda | 833,410 | `██░░░░░░░░░░░░░░░░░░` 10.1% |
+| Nissan | 682,232 | `██░░░░░░░░░░░░░░░░░░` 8.2% |
+| Hyundai | 606,796 | `█░░░░░░░░░░░░░░░░░░░` 7.3% |
+| Jeep | 603,609 | `█░░░░░░░░░░░░░░░░░░░` 7.3% |
+| Kia | 601,728 | `█░░░░░░░░░░░░░░░░░░░` 7.3% |
+| GMC | 521,345 | `█░░░░░░░░░░░░░░░░░░░` 6.3% |
+| BMW | 440,392 | `█░░░░░░░░░░░░░░░░░░░` 5.3% |
 
 </details>
 
@@ -128,16 +128,16 @@ Sample of Cars.com vehicle listings with year, make, model, trim, mileage, body 
 
 | Value | Count | Share |
 | --- | --- | --- |
-| Gasoline | 9,898,197 | `█████████████████░░░` 85.1% |
-| Hybrid | 679,070 | `█░░░░░░░░░░░░░░░░░░░` 5.8% |
-| Diesel | 448,287 | `█░░░░░░░░░░░░░░░░░░░` 3.9% |
-| Electric | 381,529 | `█░░░░░░░░░░░░░░░░░░░` 3.3% |
-| E85 Flex Fuel | 122,797 | `░░░░░░░░░░░░░░░░░░░░` 1.1% |
-| Gas | 38,668 | `░░░░░░░░░░░░░░░░░░░░` 0.3% |
-| Regular gasoline | 22,862 | `░░░░░░░░░░░░░░░░░░░░` 0.2% |
-| Plug-In Hybrid | 20,694 | `░░░░░░░░░░░░░░░░░░░░` 0.2% |
-| Regular unleaded | 10,839 | `░░░░░░░░░░░░░░░░░░░░` 0.1% |
-| Premium gasoline | 8,595 | `░░░░░░░░░░░░░░░░░░░░` 0.1% |
+| Gasoline | 9,963,718 | `█████████████████░░░` 85.1% |
+| Hybrid | 684,000 | `█░░░░░░░░░░░░░░░░░░░` 5.8% |
+| Diesel | 451,117 | `█░░░░░░░░░░░░░░░░░░░` 3.9% |
+| Electric | 384,714 | `█░░░░░░░░░░░░░░░░░░░` 3.3% |
+| E85 Flex Fuel | 123,322 | `░░░░░░░░░░░░░░░░░░░░` 1.1% |
+| Gas | 39,265 | `░░░░░░░░░░░░░░░░░░░░` 0.3% |
+| Regular gasoline | 22,943 | `░░░░░░░░░░░░░░░░░░░░` 0.2% |
+| Plug-In Hybrid | 20,869 | `░░░░░░░░░░░░░░░░░░░░` 0.2% |
+| Regular unleaded | 10,842 | `░░░░░░░░░░░░░░░░░░░░` 0.1% |
+| Premium gasoline | 8,631 | `░░░░░░░░░░░░░░░░░░░░` 0.1% |
 
 </details>
 
@@ -148,16 +148,16 @@ Sample of Cars.com vehicle listings with year, make, model, trim, mileage, body 
 
 | Value | Count | Share |
 | --- | --- | --- |
-| TX | 1,205,117 | `████░░░░░░░░░░░░░░░░` 18.5% |
-| FL | 1,168,734 | `████░░░░░░░░░░░░░░░░` 17.9% |
-| CA | 1,114,722 | `███░░░░░░░░░░░░░░░░░` 17.1% |
-| OH | 545,777 | `██░░░░░░░░░░░░░░░░░░` 8.4% |
-| IL | 543,291 | `██░░░░░░░░░░░░░░░░░░` 8.3% |
-| NY | 407,497 | `█░░░░░░░░░░░░░░░░░░░` 6.3% |
-| GA | 396,027 | `█░░░░░░░░░░░░░░░░░░░` 6.1% |
-| NC | 390,096 | `█░░░░░░░░░░░░░░░░░░░` 6.0% |
-| VA | 372,686 | `█░░░░░░░░░░░░░░░░░░░` 5.7% |
-| PA | 368,586 | `█░░░░░░░░░░░░░░░░░░░` 5.7% |
+| TX | 1,213,349 | `████░░░░░░░░░░░░░░░░` 18.5% |
+| FL | 1,176,516 | `████░░░░░░░░░░░░░░░░` 17.9% |
+| CA | 1,121,133 | `███░░░░░░░░░░░░░░░░░` 17.1% |
+| OH | 549,436 | `██░░░░░░░░░░░░░░░░░░` 8.4% |
+| IL | 546,895 | `██░░░░░░░░░░░░░░░░░░` 8.3% |
+| NY | 409,927 | `█░░░░░░░░░░░░░░░░░░░` 6.3% |
+| GA | 398,587 | `█░░░░░░░░░░░░░░░░░░░` 6.1% |
+| NC | 393,973 | `█░░░░░░░░░░░░░░░░░░░` 6.0% |
+| VA | 375,006 | `█░░░░░░░░░░░░░░░░░░░` 5.7% |
+| PA | 372,106 | `█░░░░░░░░░░░░░░░░░░░` 5.7% |
 
 </details>
 
@@ -176,23 +176,23 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 ### Car Listings
 
 
-[Vehicle Listings with Pricing](https://rebrowser.net/products/datasets/carscom/car-listings/views/listings-with-pricing) — 11,574,553 records
+[Vehicle Listings with Pricing](https://rebrowser.net/products/datasets/carscom/car-listings/views/listings-with-pricing) — 11,619,468 records
 
 ↳ `[{"field":"price","op":"gt","value":0},{"sort":"price ASC"}]`
 
-[New Vehicle Listings](https://rebrowser.net/products/datasets/carscom/car-listings/views/new-vehicle-listings) — 4,403,518 records
+[New Vehicle Listings](https://rebrowser.net/products/datasets/carscom/car-listings/views/new-vehicle-listings) — 4,417,894 records
 
 ↳ `[{"field":"stockType","op":"is","value":"New"},{"sort":"price ASC"}]`
 
-[Used Vehicle Listings](https://rebrowser.net/products/datasets/carscom/car-listings/views/used-vehicle-listings) — 7,187,425 records
+[Used Vehicle Listings](https://rebrowser.net/products/datasets/carscom/car-listings/views/used-vehicle-listings) — 7,212,077 records
 
 ↳ `[{"field":"stockType","op":"is","value":"Used"},{"sort":"price ASC"}]`
 
-[Listings with Multiple Photos](https://rebrowser.net/products/datasets/carscom/car-listings/views/listings-with-photos) — 5,035,512 records
+[Listings with Multiple Photos](https://rebrowser.net/products/datasets/carscom/car-listings/views/listings-with-photos) — 5,071,891 records
 
 ↳ `[{"field":"imagesCount","op":"gt","value":5},{"sort":"imagesCount DESC"}]`
 
-[SUV Listings](https://rebrowser.net/products/datasets/carscom/car-listings/views/suv-listings) — 6,367,302 records
+[SUV Listings](https://rebrowser.net/products/datasets/carscom/car-listings/views/suv-listings) — 6,388,582 records
 
 ↳ `[{"field":"bodyStyle","op":"is","value":"SUV"},{"sort":"price ASC"}]`
 
@@ -288,7 +288,7 @@ On Rebrowser you can:
 @misc{rebrowser_carscom,
   author       = {Rebrowser},
   title        = {Cars.com Vehicle Listings Dataset},
-  year         = {2026},
+  year         = {2027},
   howpublished = {\url{https://rebrowser.net/products/datasets/carscom}},
   note         = {Accessed: YYYY-MM-DD}
 }
